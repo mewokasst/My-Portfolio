@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Portfolio Documentation — Danilo C. Francisco</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 18mm 16mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11pt;
+      line-height: 1.5;
+      color: #000000;
+      background: #ffffff;
+    }
+
+    .cover {
+      padding-top: 20mm;
+      page-break-after: always;
+    }
+
+    .cover-bar {
+      display: none;
+    }
+
+    .cover-kicker {
+      font-size: 11pt;
+      font-weight: normal;
+      color: #000000;
+      margin: 0 0 6px;
+    }
+
+    .cover h1 {
+      font-size: 18pt;
+      font-weight: bold;
+      line-height: 1.25;
+      margin: 0 0 6px;
+      color: #000000;
+    }
+
+    .cover-sub {
+      font-size: 11pt;
+      color: #000000;
+      margin: 0 0 22px;
+    }
+
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 11pt;
+    }
+
+    .meta-table td {
+      padding: 8px 10px;
+      border: 1px solid #000000;
+      vertical-align: top;
+      color: #000000;
+      background: #ffffff;
+    }
+
+    .meta-table td:first-child {
+      width: 34%;
+      font-weight: bold;
+      background: #ffffff;
+      color: #000000;
+    }
+
+    .meta-table a {
+      color: #000000;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+
+    .url-note {
+      font-size: 9pt;
+      color: #6b7280;
+      margin-top: 3px;
+    }
+
+    .cover-footer {
+      font-size: 9.5pt;
+      color: #6b7280;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .doc-section {
+      page-break-inside: avoid;
+      margin-bottom: 18px;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin: 0 0 6px;
+    }
+
+    .sec-num {
+      font-size: 12pt;
+      font-weight: bold;
+      color: #000000;
+    }
+    .sec-num::after {
+      content: ".";
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 12pt;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .sec-desc {
+      margin: 0 0 10px;
+      color: #000000;
+      font-size: 10.5pt;
+    }
+
+    .shot-frame {
+      border: 1px solid #000000;
+      padding: 4px;
+      background: #ffffff;
+      text-align: center;
+    }
+
+    .shot-frame img {
+      display: block;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      max-height: 168mm;
+      margin: 0 auto;
+    }
+
+    .shot-caption {
+      font-size: 9.5pt;
+      color: #000000;
+      margin: 6px 0 0;
+      text-align: center;
+    }
+
+    .links-box {
+      margin-top: 12px;
+      border: 1px solid #000000;
+      background: #ffffff;
+      padding: 10px 14px;
+      font-size: 10pt;
+    }
+
+    .links-box h3 {
+      margin: 0 0 6px;
+      font-size: 10.5pt;
+      color: #000000;
+    }
+
+    .links-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .links-box a {
+      color: #000000;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- ============ COVER PAGE ============ -->
+  <section class="cover">
+    <div>
+      <div class="cover-bar"></div>
+      <p class="cover-kicker">Final Course Output · Information Technology</p>
+      <h1>Digital Portfolio Documentation</h1>
+      <p class="cover-sub">
+        Creating a Professional Online Identity and Digital Portfolio for the IT Industry
+      </p>
+
+      <table class="meta-table">
+        <tr>
+          <td>Student Name</td>
+          <td><strong>Danilo C. Francisco</strong></td>
+        </tr>
+        <tr>
+          <td>Program / School</td>
+          <td>Bachelor of Science in Information Technology<br />Panpacific University – Tayug Campus</td>
+        </tr>
+        <tr>
+          <td>Location</td>
+          <td>Panganiban, Tayug, Pangasinan</td>
+        </tr>
+        <tr>
+          <td>Contact Email</td>
+          <td><a href="mailto:danilo.collejo.francisco@gmail.com">danilo.collejo.francisco@gmail.com</a></td>
+        </tr>
+        <tr>
+          <td>Contact Number</td>
+          <td>09949604180</td>
+        </tr>
+        <tr>
+          <td>GitHub Profile</td>
+          <td><a href="https://github.com/mewokasst">https://github.com/mewokasst</a></td>
+        </tr>
+        <tr>
+          <td>LinkedIn Profile</td>
+          <td><a href="https://www.linkedin.com/in/danilo-francisco-94bb0b458/">https://www.linkedin.com/in/danilo-francisco-94bb0b458/</a></td>
+        </tr>
+        <tr>
+          <td>Portfolio Website Link (URL)</td>
+          <td>
+            <a href="https://mewokasst.github.io/My-Portfolio/">https://mewokasst.github.io/My-Portfolio/</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Date Prepared</td>
+          <td>December 27, 2026</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1: HOMEPAGE ============ -->
+  <section class="doc-section">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>Digital Portfolio Homepage</h2>
+    </div>
+    <p class="sec-desc">
+      Screenshot of the completed digital portfolio homepage showing the navigation bar,
+      profile photograph, name, program, contact summary, and professional profile links.
+    </p>
+    <div class="shot-frame">
+      <img src="screenshots/01-homepage.png" alt="Portfolio Homepage Screenshot" />
+    </div>
+    <p class="shot-caption">Figure 1. Digital Portfolio Homepage — Danilo C. Francisco</p>
+  </section>
+
+  <!-- ============ SECTION 2: PERSONAL INFO & INTRO ============ -->
+  <section class="doc-section">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Personal Information &amp; Professional Introduction</h2>
+    </div>
+    <p class="sec-desc">
+      Screenshot showing the About section, personal introduction, and career objective
+      aligned with IT support, troubleshooting, and networking.
+    </p>
+    <div class="shot-frame">
+      <img src="screenshots/02-about.png" alt="About and Career Objective Screenshot" />
+    </div>
+    <p class="shot-caption">Figure 2. Personal Introduction and Career Objective</p>
+  </section>
+
+  <!-- ============ SECTION 3: EDUCATION & SKILLS ============ -->
+  <section class="doc-section page-break">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Educational Background &amp; Technical Skills</h2>
+    </div>
+    <p class="sec-desc">
+      Screenshot of educational background (Panpacific University – Tayug Campus,
+      Panganiban National High School, and Panganiban Central School) and core IT skills.
+    </p>
+    <div class="shot-frame">
+      <img src="screenshots/03-education-skills.png" alt="Education and Skills Screenshot" />
+    </div>
+    <p class="shot-caption">Figure 3. Educational Background and Technical Skills</p>
+  </section>
+
+  <!-- ============ SECTION 4: CERTIFICATES ============ -->
+  <section class="doc-section">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Certificates &amp; Training Credentials</h2>
+    </div>
+    <p class="sec-desc">
+      Screenshot of the four Cisco Networking Academy credentials listed in the portfolio:
+      Industrial Networking Essentials, Networking Protocols Basics, IT Customer Support Basics,
+      and Networking Basics.
+    </p>
+    <div class="shot-frame">
+      <img src="screenshots/04-certificates.png" alt="Certificates Screenshot" />
+    </div>
+    <p class="shot-caption">Figure 4. Certificates and Training Credentials</p>
+  </section>
+
+  <!-- ============ SECTION 5: EXPERIENCE, PROJECTS & CONTACT ============ -->
+  <section class="doc-section page-break">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>Experience, Projects, Contact &amp; Portfolio Links</h2>
+    </div>
+    <p class="sec-desc">
+      Screenshot of Work Experience (320-hour OJT/Internship), Character Reference,
+      Projects &amp; Accomplishments, Contact Information, and Professional Links.
+    </p>
+    <div class="shot-frame">
+      <img src="screenshots/05-projects-contact.png" alt="Experience, Projects, and Contact Screenshot" />
+    </div>
+    <p class="shot-caption">Figure 5. Work Experience, Projects, Contact Information, and Links</p>
+
+    <div class="links-box">
+      <h3>Online Profiles &amp; Portfolio Links</h3>
+      <ul>
+        <li><strong>GitHub:</strong> <a href="https://github.com/mewokasst">https://github.com/mewokasst</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/danilo-francisco-94bb0b458/">https://www.linkedin.com/in/danilo-francisco-94bb0b458/</a></li>
+        <li><strong>JobStreet:</strong> <a href="https://ph.jobstreet.com/profile/me">https://ph.jobstreet.com/profile/me</a> <em>(update to shareable public profile link if required)</em></li>
+        <li><strong>Portfolio Website:</strong> <a href="https://mewokasst.github.io/My-Portfolio/">https://mewokasst.github.io/My-Portfolio/</a></li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>
